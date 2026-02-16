@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wacey Tutoring | Free ATAR Resources | WA's Premier Tutoring</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        dark: '#000000',
+                        'dark-card': '#111111',
+                        'text-muted': '#888888',
+                        'text-dim': '#666666',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #000000;
+            color: #ffffff;
+            font-family: 'Inter', sans-serif;
+        }
+        .font-serif {
+            font-family: 'Playfair Display', serif;
+        }
+        .text-balance {
+            text-wrap: balance;
+        }
+        .school-marquee {
+            animation: scroll 30s linear infinite;
+        }
+        @keyframes scroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        .gradient-fade {
+            background: linear-gradient(to right, #000 0%, transparent 10%, transparent 90%, #000 100%);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 bg-black/80 backdrop-blur-sm border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center gap-2">
+                    <div class="w-8 h-8 bg-white rounded-lg flex items-center justify-center">
+                        <span class="text-black font-bold text-lg">w</span>
+                    </div>
+                    <span class="text-white font-semibold text-lg tracking-tight">wacey</span>
+                </div>
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="#" class="text-sm text-gray-300 hover:text-white transition-colors">Resources</a>
+                    <a href="#" class="text-sm text-gray-300 hover:text-white transition-colors">Pricing</a>
+                    <a href="#" class="text-sm text-gray-300 hover:text-white transition-colors">About</a>
+                    <a href="#" class="px-5 py-2 bg-white text-black rounded-full text-sm font-medium hover:bg-gray-200 transition-colors">Book Free Trial</a>
+                </div>
+                <button class="md:hidden text-white">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="max-w-4xl">
+                <p class="text-sm text-text-muted mb-4 tracking-wide uppercase">Years 7-12 WACE Tutoring</p>
+                <h1 class="text-5xl md:text-7xl lg:text-8xl font-serif font-medium leading-[0.95] mb-6 text-balance">
+                    What will you<br>learn?
+                </h1>
+                <p class="text-xl md:text-2xl text-text-muted mb-12 max-w-2xl font-light">
+                    Redefining resource access in Western Australia
+                </p>
+            </div>
+
+            <!-- School Logos Marquee -->
+            <div class="mt-16 relative overflow-hidden">
+                <p class="text-sm text-text-dim mb-6 uppercase tracking-widest">Trusted by students from WA's top schools</p>
+                <div class="relative">
+                    <div class="flex gap-12 school-marquee whitespace-nowrap">
+                        <span class="text-lg text-text-muted hover:text-white transition-colors cursor-default">Perth Modern School</span>
+                        <span class="text-lg text-text-muted hover:text-white transition-colors cursor-default">Churchlands SHS</span>
+                        <span class="text-lg text-text-muted hover:text-white transition-colors cursor-default">Rossmoyne SHS</span>
+                        <span class="text-lg text-text-muted hover:text-white transition-colors cursor-default">Shenton College</span>
+                        <span class="text-lg text-text-muted hover:text-white transition-colors cursor-default">Willetton SHS</span>
+                        <span class="text-lg text-text-muted hover:text-white transition-colors cursor-default">Applecross SHS</span>
+                        <span class="text-lg text-text-muted hover:text-white transition-colors cursor-default">Duncraig SHS</span>
+                        <span class="text-lg text-text-muted hover:text-white transition-colors cursor-default">Mount Lawley SHS</span>
+                        <span class="text-lg text-text-muted hover:text-white transition-colors cursor-default">John Curtin</span>
+                        <!-- Duplicate for seamless loop -->
+                        <span class="text-lg text-text-muted hover:text-white transition-colors cursor-default">Perth Modern School</span>
+                        <span class="text-lg text-text-muted hover:text-white transition-colors cursor-default">Churchlands SHS</span>
+                        <span class="text-lg text-text-muted hover:text-white transition-colors cursor-default">Rossmoyne SHS</span>
+                        <span class="text-lg text-text-muted hover:text-white transition-colors cursor-default">Shenton College</span>
+                    </div>
+                    <div class="absolute inset-0 gradient-fade pointer-events-none"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Us Section -->
+    <section class="py-24 px-6 lg:px-8 bg-dark-card">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid lg:grid-cols-2 gap-16 items-start">
+                <div>
+                    <p class="text-sm text-text-dim mb-4 uppercase tracking-widest">WHY US</p>
+                    <h2 class="text-4xl md:text-5xl font-serif font-medium mb-8 leading-tight">
+                        Genuine tutors.<br>Passionate tutors.
+                    </h2>
+                    <p class="text-lg text-gray-300 mb-6 leading-relaxed">
+                        wacey was founded on genuine passion for education. Tutors who genuinely care.
+                    </p>
+                    <p class="text-text-muted leading-relaxed">
+                        Each tutor are ranked as Australia's top 3% achieving an ATAR of at least 97 with all of our tutors studying at WA's top courses and universities.
+                    </p>
+                </div>
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=800&h=1000&fit=crop" alt="Student writing on whiteboard" class="rounded-2xl w-full object-cover aspect-[4/5]">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- We Are Different Section -->
+    <section class="py-24 px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid lg:grid-cols-2 gap-16 items-start">
+                <div class="order-2 lg:order-1 relative">
+                    <img src="https://images.unsplash.com/photo-1475721027767-p428de3f515f?w=800&h=1000&fit=crop" alt="Student speaking at podium" class="rounded-2xl w-full object-cover aspect-[3/4]">
+                </div>
+                <div class="order-1 lg:order-2">
+                    <h2 class="text-4xl md:text-5xl font-serif font-medium mb-8 leading-tight">
+                        We are different.
+                    </h2>
+                    <p class="text-lg text-gray-300 mb-12 leading-relaxed">
+                        We've been through the WACE system. We know what works and what doesn't. We will walk the journey with your child every step of the way.
+                    </p>
+
+                    <div class="space-y-10">
+                        <div>
+                            <h3 class="text-xl font-semibold mb-3">Support every step of the way</h3>
+                            <p class="text-text-muted leading-relaxed">
+                                Not just classes, not just sessions; but continuous support 24/7 online support just for your child. Visit our discord server.
+                            </p>
+                        </div>
+
+                        <div>
+                            <h3 class="text-xl font-semibold mb-3">Resource ecosystem</h3>
+                            <p class="text-text-muted leading-relaxed">
+                                We have an entire ecosystem of study resources created and collated by WA's top students. <strong class="text-white font-semibold">Study resources that work.</strong> Visit our resources page.
+                            </p>
+                        </div>
+
+                        <div>
+                            <h3 class="text-xl font-semibold mb-3">Structure</h3>
+                            <p class="text-text-muted leading-relaxed">
+                                We don't teach to <strong class="text-white font-semibold">regurgitate</strong>. We teach to <strong class="text-white font-semibold">visualise, understand</strong> and <strong class="text-white font-semibold">apply concepts</strong> that allow students to answer back-page questions that are beyond what you learn in class. Book Free Trial.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quote Section -->
+    <section class="py-24 px-6 lg:px-8 bg-dark-card">
+        <div class="max-w-4xl mx-auto text-center">
+            <p class="text-sm text-text-dim mb-8 uppercase tracking-widest">WHY STUDENTS TRUST US</p>
+            
+            <blockquote class="text-3xl md:text-4xl font-serif font-medium leading-tight mb-6">
+                "I don't believe in instant results, I believe in consistency & discipline."
+            </blockquote>
+            <p class="text-xl text-text-muted mb-12 font-serif">consistency & discipline."</p>
+
+            <div class="flex flex-col items-center gap-4">
+                <div class="w-16 h-16 rounded-full bg-gray-700 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face" alt="Jonathan" class="w-full h-full object-cover">
+                </div>
+                <div class="text-center">
+                    <p class="font-semibold text-lg">Jonathan</p>
+                    <p class="text-text-muted">Founder & Lead Tutor</p>
+                </div>
+            </div>
+
+            <p class="mt-8 text-text-muted max-w-2xl mx-auto">
+                At wacey we teach your child confidence, perseverance and resilience, vital traits required to succeed.
+            </p>
+        </div>
+    </section>
+
+    <!-- Why Wacey / Features Section -->
+    <section class="py-24 px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <p class="text-sm text-text-dim mb-4 uppercase tracking-widest">Why Wacey?</p>
+            <h2 class="text-4xl md:text-5xl font-serif font-medium mb-4 leading-tight">
+                Your goals. Our standard.
+            </h2>
+            <p class="text-lg text-text-muted mb-16 max-w-2xl">
+                Every tutor has walked in your shoes — here's everything we do to help you succeed.
+            </p>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-x-12 gap-y-16">
+                <!-- Feature 1 -->
+                <div class="flex gap-4">
+                    <div class="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center flex-shrink-0">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-white">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                            <polyline points="14 2 14 8 20 8"></polyline>
+                            <line x1="16" y1="13" x2="8" y2="13"></line>
+                            <line x1="16" y1="17" x2="8" y2="17"></line>
+                            <polyline points="10 9 9 9 8 9"></polyline>
+                        </svg>
+                    </div>
+                    <div>
+                        <h3 class="text-lg font-semibold mb-2">Weekly Personalised Booklets</h3>
+                        <p class="text-text-muted text-sm leading-relaxed">Custom booklets each week, tailored to weak areas and exam readiness — no generic worksheets.</p>
+                    </div>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="flex gap-4">
+                    <div class="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center flex-shrink-0">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-white">
+                            <line x1="18" y1="20" x2="18" y2="10"></line>
+                            <line x1="12" y1="20" x2="12" y2="4"></line>
+                            <line x1="6" y1="20" x2="6" y2="14"></line>
+                        </svg>
+                    </div>
+                    <div>
+                        <h3 class="text-lg font-semibold mb-2">Student Progress Tracking</h3>
+                        <p class="text-text-muted text-sm leading-relaxed">We track progress week-by-week so you always know where you stand and what to focus on.</p>
+                    </div>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="flex gap-4">
+                    <div class="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center flex-shrink-0">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-white">
+                            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                        </svg>
+                    </div>
+                    <div>
+                        <h3 class="text-lg font-semibold mb-2">Full Resource Ecosystem</h3>
+                        <p class="text-text-muted text-sm leading-relaxed">An entire library of booklets, study guides, and course materials — all free and built for WACE.</p>
+                    </div>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="flex gap-4">
+                    <div class="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center flex-shrink-0">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-white">
+                            <polygon points="23 7 16 12 23 17 23 7"></polygon>
+                            <rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect>
+                        </svg>
+                    </div>
+                    <div>
+                        <h3 class="text-lg font-semibold mb-2">Video Recordings</h3>
+                        <p class="text-text-muted text-sm leading-relaxed">Every session is recorded so students can rewatch lessons and revise tricky concepts anytime.</p>
+                    </div>
+                </div>
+
+                <!-- Feature 5 -->
+                <div class="flex gap-4">
+                    <div class="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center flex-shrink-0">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-white">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="9" cy="7" r="4"></circle>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                        </svg>
+                    </div>
+                    <div>
+                        <h3 class="text-lg font-semibold mb-2">Tutors Who've Been There</h3>
+                        <p class="text-text-muted text-sm leading-relaxed">Every tutor achieved a 97+ ATAR — they know what it takes because they've done it themselves.</p>
+                    </div>
+                </div>
+
+                <!-- Feature 6 -->
+                <div class="flex gap-4">
+                    <div class="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center flex-shrink-0">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-white">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <polyline points="12 6 12 12 16 14"></polyline>
+                        </svg>
+                    </div>
+                    <div>
+                        <h3 class="text-lg font-semibold mb-2">Exam-Focused Strategy</h3>
+                        <p class="text-text-muted text-sm leading-relaxed">We teach students how to approach exams, manage time, and maximise marks under pressure.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="py-24 px-6 lg:px-8 bg-dark-card">
+        <div class="max-w-7xl mx-auto">
+            <p class="text-sm text-text-dim mb-4 uppercase tracking-widest">Pricing</p>
+            <h2 class="text-4xl md:text-5xl font-serif font-medium mb-4 leading-tight">
+                Simple, transparent pricing.
+            </h2>
+            <p class="text-lg text-text-muted mb-16">
+                No lock-in contracts. No hidden fees. Just great tutoring.
+            </p>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Online Resources -->
+                <div class="border border-white/10 rounded-2xl p-8">
+                    <h3 class="text-xl font-semibold mb-2">Online Resources</h3>
+                    <p class="text-text-muted text-sm mb-6">Full access to our WACE study library</p>
+                    <div class="mb-6">
+                        <span class="text-4xl font-serif font-medium">$1.99</span>
+                        <span class="text-text-muted">/month</span>
+                    </div>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-start gap-3 text-sm text-text-muted">
+                            <span class="text-white mt-1">•</span>
+                            <span>All booklets & study guides</span>
+                        </li>
+                        <li class="flex items-start gap-3 text-sm text-text-muted">
+                            <span class="text-white mt-1">•</span>
+                            <span>Course materials for every subject</span>
+                        </li>
+                        <li class="flex items-start gap-3 text-sm text-text-muted">
+                            <span class="text-white mt-1">•</span>
+                            <span>Regular content updates</span>
+                        </li>
+                        <li class="flex items-start gap-3 text-sm text-text-muted">
+                            <span class="text-white mt-1">•</span>
+                            <span>Download & print anytime</span>
+                        </li>
+                    </ul>
+                    <button class="w-full py-3 border border-white/20 rounded-full text-sm font-medium hover:bg-white hover:text-black transition-colors">
+                        Get Started
+                    </button>
+                </div>
+
+                <!-- 1:1 Tutoring -->
+                <div class="bg-white text-black rounded-2xl p-8">
+                    <h3 class="text-xl font-semibold mb-2">1:1 Tutoring</h3>
+                    <p class="text-gray-600 text-sm mb-6">Personalised sessions with a 97+ ATAR tutor</p>
+                    <div class="mb-6">
+                        <span class="text-4xl font-serif font-medium">$45</span>
+                        <span class="text-gray-600">/hr</span>
+                    </div>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-start gap-3 text-sm text-gray-700">
+                            <span class="text-black mt-1">•</span>
+                            <span>Tailored lesson plans</span>
+                        </li>
+                        <li class="flex items-start gap-3 text-sm text-gray-700">
+                            <span class="text-black mt-1">•</span>
+                            <span>Weekly personalised booklets</span>
+                        </li>
+                        <li class="flex items-start gap-3 text-sm text-gray-700">
+                            <span class="text-black mt-1">•</span>
+                            <span>Progress tracking & reports</span>
+                        </li>
+                        <li class="flex items-start gap-3 text-sm text-gray-700">
+                            <span class="text-black mt-1">•</span>
+                            <span>Session recordings included</span>
+                        </li>
+                    </ul>
+                    <button class="w-full py-3 bg-black text-white rounded-full text-sm font-medium hover:bg-gray-800 transition-colors">
+                        Book Free Trial
+                    </button>
+                </div>
+
+                <!-- Group Tutoring -->
+                <div class="border border-white/10 rounded-2xl p-8">
+                    <h3 class="text-xl font-semibold mb-2">Group Tutoring</h3>
+                    <p class="text-text-muted text-sm mb-6">Learn alongside peers in small focused groups</p>
+                    <div class="mb-6">
+                        <span class="text-4xl font-serif font-medium">$15</span>
+                        <span class="text-text-muted">/hr</span>
+                    </div>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-start gap-3 text-sm text-text-muted">
+                            <span class="text-white mt-1">•</span>
+                            <span>Small group sizes (max 5)</span>
+                        </li>
+                        <li class="flex items-start gap-3 text-sm text-text-muted">
+                            <span class="text-white mt-1">•</span>
+                            <span>Collaborative problem solving</span>
+                        </li>
+                        <li class="flex items-start gap-3 text-sm text-text-muted">
+                            <span class="text-white mt-1">•</span>
+                            <span>Shared resources & notes</span>
+                        </li>
+                        <li class="flex items-start gap-3 text-sm text-text-muted">
+                            <span class="text-white mt-1">•</span>
+                            <span>Session recordings included</span>
+                        </li>
+                    </ul>
+                    <button class="w-full py-3 border border-white/20 rounded-full text-sm font-medium hover:bg-white hover:text-black transition-colors">
+                        Join Group
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources Section -->
+    <section class="py-24 px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid lg:grid-cols-2 gap-16 items-start">
+                <div>
+                    <p class="text-sm text-text-dim mb-4 uppercase tracking-widest">FREE RESOURCES</p>
+                    <h2 class="text-4xl md:text-5xl font-serif font-medium mb-6 leading-tight">
+                        Study Resources
+                    </h2>
+                    <p class="text-lg text-text-muted mb-12">
+                        Access our complete library of revision materials.
+                    </p>
+
+                    <div class="space-y-6">
+                        <div class="border-b border-white/10 pb-6">
+                            <h3 class="text-xl font-semibold mb-2">Maths Methods</h3>
+                            <p class="text-text-muted text-sm">Complete revision guide covering differentiation, integration, and probability.</p>
+                        </div>
+
+                        <div class="border-b border-white/10 pb-6">
+                            <h3 class="text-xl font-semibold mb-2">Chemistry ATAR</h3>
+                            <p class="text-text-muted text-sm">Comprehensive notes on organic chemistry, equilibrium, and redox reactions.</p>
+                        </div>
+
+                        <div class="border-b border-white/10 pb-6">
+                            <h3 class="text-xl font-semibold mb-2">Economics ATAR</h3>
+                            <p class="text-text-muted text-sm">Complete collated course guides from the business cycle all the way to the APF.</p>
+                        </div>
+
+                        <a href="#" class="inline-flex items-center gap-2 text-white font-medium hover:gap-3 transition-all">
+                            View all resources
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=800&h=1000&fit=crop" alt="Students in classroom" class="rounded-2xl w-full object-cover aspect-[4/5]">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mock Papers Section -->
+    <section class="py-24 px-6 lg:px-8 bg-dark-card">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=800&h=600&fit=crop" alt="Study materials and mock papers" class="rounded-2xl w-full object-cover">
+                </div>
+                <div>
+                    <h2 class="text-4xl md:text-5xl font-serif font-medium mb-6 leading-tight">
+                        Mock papers, notes, exam questions & more.
+                    </h2>
+                    <p class="text-xl text-text-muted mb-4">for students</p>
+                    <p class="text-lg text-text-muted">
+                        All in 1 online ecosystem. Made for WA students.designed for WA students.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-24 px-6 lg:px-8">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-4xl md:text-6xl font-serif font-medium mb-6 leading-tight">
+                What are you waiting for?
+            </h2>
+            <p class="text-xl text-text-muted mb-10">
+                Get started on your journey for free today. Let's make it count.
+            </p>
+            <button class="px-8 py-4 bg-white text-black rounded-full text-lg font-medium hover:bg-gray-200 transition-colors">
+                Book Free Trial
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 px-6 lg:px-8 border-t border-white/10">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex items-center gap-2">
+                <div class="w-8 h-8 bg-white rounded-lg flex items-center justify-center">
+                    <span class="text-black font-bold text-lg">w</span>
+                </div>
+                <span class="text-white font-semibold">wacey</span>
+            </div>
+            <div class="flex gap-8 text-sm text-text-muted">
+                <a href="#" class="hover:text-white transition-colors">Privacy</a>
+                <a href="#" class="hover:text-white transition-colors">Terms</a>
+                <a href="#" class="hover:text-white transition-colors">Contact</a>
+            </div>
+            <p class="text-sm text-text-dim">© 2024 Wacey Tutoring. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
